@@ -41,7 +41,6 @@ const schemaLocalBusiness = {
     postalCode: "3194",
     addressCountry: "AU",
   },
-  geo: { "@type": "GeoCoordinates", latitude: -37.9736, longitude: 145.0724 },
   areaServed: [
     { "@type": "City", name: "Melbourne" },
     { "@type": "AdministrativeArea", name: "Bayside, Victoria" },
@@ -56,29 +55,12 @@ const schemaLocalBusiness = {
   parentOrganization: {
     "@type": "Organization",
     name: "Cherry Builds",
-    url: "https://cherrybuilds.com.au",
+    url: "https://www.cherrybuilds.com.au",
   },
   image: "https://www.aquatightwaterproofing.au/logos/aqua-tight.png",
   logo: {
     "@type": "ImageObject",
     url: "https://www.aquatightwaterproofing.au/logos/aqua-tight.png",
-  },
-  priceRange: "$$",
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "07:00",
-      closes: "18:00",
-    },
-  ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    bestRating: "5",
-    worstRating: "1",
-    ratingCount: "22",
-    reviewCount: "22",
   },
 };
 

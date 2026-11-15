@@ -25,7 +25,7 @@ const AQUA_ACCENT = "#7dd8e8";
 
 const schemaLocalBusiness = {
   "@context": "https://schema.org",
-  "@type": ["Plumber", "LocalBusiness"],
+  "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
   "@id": "https://www.aquatightwaterproofing.au/#business",
   name: "Aquatight Waterproofing",
   description:

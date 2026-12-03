@@ -14,6 +14,7 @@ export const ROUTES = [
   "/service-areas",
   "/our-work",
   "/aqua-pods",
+  "/balcony-waterproofing",
   ...WORK.map((p) => `/projects/${projectSlug(p)}`),
 ];
 

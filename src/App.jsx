@@ -9,6 +9,7 @@ const ServiceAreas = lazy(() => import("./pages/ServiceAreas.jsx"));
 const ProjectDetail = lazy(() => import("./pages/ProjectDetail.jsx"));
 const OurWork = lazy(() => import("./pages/OurWork.jsx"));
 const AquaPods = lazy(() => import("./pages/AquaPods.jsx"));
+const BalconyWaterproofing = lazy(() => import("./pages/BalconyWaterproofing.jsx"));
 const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 
 function ScrollToTop() {
@@ -63,6 +64,7 @@ export default function App() {
           <Route path="/service-areas" element={<ServiceAreas />} />
           <Route path="/our-work" element={<OurWork />} />
           <Route path="/aqua-pods" element={<AquaPods />} />
+          <Route path="/balcony-waterproofing" element={<BalconyWaterproofing />} />
           <Route path="/projects/:slug" element={<ProjectDetail />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

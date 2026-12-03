@@ -32,7 +32,8 @@ export default function StickyQuoteBar() {
   }, [location.pathname]);
 
   const isHome = location.pathname === "/";
-  const quoteHref = isHome ? "#contact" : "/#contact";
+  // the balcony landing page has its own #contact form, so stay on the page
+  const quoteHref = isHome || location.pathname === "/balcony-waterproofing" ? "#contact" : "/#contact";
 
   return (
     <AnimatePresence>

@@ -213,7 +213,7 @@ export default function BalconyWaterproofing() {
             </p>
             <p className="mt-3 flex items-start gap-2 text-sm sm:text-base text-white/85">
               <ShieldCheck className="w-5 h-5 flex-shrink-0 mt-0.5" />
-              <span>AS3740 certified (the Australian waterproofing standard) · Fully insured · 18+ years waterproofing</span>
+              <span>AS3740 certified (the Australian waterproofing standard) · Fully insured</span>
             </p>
             <CallButton light className="mt-4 w-full sm:w-auto" />
           </div>

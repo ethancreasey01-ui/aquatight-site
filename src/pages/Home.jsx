@@ -27,7 +27,7 @@ const schemaLocalBusiness = {
   "@context": "https://schema.org",
   "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
   "@id": "https://www.aquatightwaterproofing.au/#business",
-  name: "Aquatight Waterproofing",
+  name: "Aquatight Waterproofing Melbourne",
   description:
     "AS3740-certified waterproofing specialists in Melbourne. Bathrooms, balconies, rectification works, tiling, and Aqua Pods across Bayside, Mornington Peninsula, and Eastern Suburbs.",
   url: "https://www.aquatightwaterproofing.au",
@@ -49,7 +49,7 @@ const schemaLocalBusiness = {
   ],
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
-    credentialCategory: "licence",
+    credentialCategory: "certification",
     name: "AS3740 Waterproofing Certification",
   },
   parentOrganization: {
@@ -68,7 +68,7 @@ const schemaServices = {
   "@context": "https://schema.org",
   "@type": "ItemList",
   "@id": "https://www.aquatightwaterproofing.au/#services",
-  name: "Waterproofing Services by Aquatight",
+  name: "Waterproofing Services by Aquatight Waterproofing Melbourne",
   url: "https://www.aquatightwaterproofing.au/#services",
   numberOfItems: SERVICES.length,
   itemListElement: SERVICES.map((svc, i) => ({
@@ -138,7 +138,7 @@ function Hero() {
         </h1>
 
         <p className="text-base sm:text-xl text-white/90 max-w-2xl mx-auto mb-7 sm:mb-9 leading-relaxed">
-          Expert waterproofing for bathrooms, balconies, wet areas, and rectification works across Melbourne&apos;s Bayside, Mornington Peninsula, and Eastern Suburbs.
+          Expert waterproofing for bathrooms, balconies, wet areas, and rectification works across Melbourne&apos;s Bayside, Mornington Peninsula, and Eastern Suburbs, including Brighton, Sandringham, Mentone, Frankston, Mornington and Glen Waverley.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
@@ -191,7 +191,8 @@ function About() {
               Certified waterproofing professionals
             </h2>
             <p className="mt-5 text-neutral-600 leading-relaxed">
-              Aquatight Waterproofing protects Melbourne homes and structures from water damage.
+              Aquatight Waterproofing Melbourne is a waterproofing business serving Melbourne, Victoria, across Bayside, the Mornington Peninsula and the Eastern Suburbs.
+              We protect homes and structures from water damage.
               Our licensed waterproofers specialise in AS3740-compliant systems for
               bathrooms, balconies, laundries, and all domestic wet areas.
             </p>
@@ -928,12 +929,12 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Aquatight Waterproofing | AS3740 Certified Waterproofers Melbourne</title>
+        <title>Aquatight Waterproofing Melbourne | AS3740 Certified Waterproofers</title>
         <meta
           name="description"
-          content="AS3740 certified waterproofers in Melbourne: bathroom waterproofing, balcony rectification, tiling, renovations and Aqua Pods. Bayside, Mornington Peninsula and Eastern Suburbs. Certificate on every job. Free inspection."
+          content="Aquatight Waterproofing Melbourne: AS3740 certified bathroom and balcony waterproofing in Bayside, Mornington Peninsula and Eastern Suburbs. Free inspections."
         />
-        <meta property="og:title" content="Aquatight Waterproofing | AS3740 Certified Waterproofers Melbourne" />
+        <meta property="og:title" content="Aquatight Waterproofing Melbourne | AS3740 Certified Waterproofers" />
         <meta
           property="og:description"
           content="AS3740-certified waterproofing across Melbourne. Bathrooms, balconies, tiling, rectification, and Aqua Pods. Certificate on every job."

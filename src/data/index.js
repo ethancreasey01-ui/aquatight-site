@@ -329,7 +329,7 @@ export const FAQS = [
   },
   {
     q: "What areas do you service?",
-    a: "We service Melbourne's Bayside suburbs, the Mornington Peninsula, and the Eastern Suburbs.",
+    a: "We service Melbourne's Bayside suburbs, the Mornington Peninsula, and the Eastern Suburbs, including Brighton, Sandringham, Mentone, Frankston, Mornington, Glen Waverley and Ringwood. See our service areas page for the full list.",
   },
   {
     q: "Can you waterproof without removing tiles?",
@@ -338,6 +338,10 @@ export const FAQS = [
   {
     q: "How do I know if my waterproofing has failed?",
     a: "Signs include damp patches on walls or ceilings near wet areas, mould growth, lifting tiles, or musty odours. We offer free, obligation-free inspections, get in touch if you're concerned.",
+  },
+  {
+    q: "How do I get a quote?",
+    a: "Use the quote form on this page or call us on the number at the top of the page. We offer free, obligation-free inspections, so we can assess the job before quoting.",
   },
   {
     q: "What are Aqua Pods?",

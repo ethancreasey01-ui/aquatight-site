@@ -27,7 +27,8 @@ const schemaLocalBusiness = {
   "@context": "https://schema.org",
   "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
   "@id": "https://www.aquatightwaterproofing.au/#business",
-  name: "Aquatight Waterproofing Melbourne",
+  name: "Aquatight Waterproofing",
+  alternateName: "Aquatight Waterproofing Melbourne",
   description:
     "AS3740-certified waterproofing specialists in Melbourne. Bathrooms, balconies, rectification works, tiling, and Aqua Pods across Bayside, Mornington Peninsula, and Eastern Suburbs.",
   url: "https://www.aquatightwaterproofing.au",
